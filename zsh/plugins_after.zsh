@@ -1,6 +1,8 @@
 # External plugins (initialized after)
 
 # Auto suggestion
+# Keep suggestions readable on dark backgrounds, but distinct from typed text.
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=245'
 source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 # z quick jump plugin
 source ~/.zsh/plugins/zsh-z.plugin.zsh
