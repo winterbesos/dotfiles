@@ -10,3 +10,7 @@ debugger/
 lazygit/state.yml
 
 **/.DS_Store
+
+# Installed and updated by TPM, not tracked by this repository.
+/tmux/plugins/
+/tmux/tpm/

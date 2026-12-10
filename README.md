@@ -4,6 +4,11 @@ After cloning this repo, run `install` to automatically set up the development
 environment. Note that the install script is idempotent: it can safely be run
 multiple times.
 
+The installer bootstraps the Tmux Plugin Manager (TPM). After starting tmux,
+press `Ctrl-a` then `I` to install the plugins listed in `tmux/plugins.conf`.
+Use `Ctrl-a` then `U` to update them. TPM manages their versions independently
+of this repository.
+
 For the color scheme to look right, you will also need terminal-specific
 support. The configuration for that, along with a whole bunch of other
 machine-specific configuration, is located in [dotfiles-local][dotfiles-local].
