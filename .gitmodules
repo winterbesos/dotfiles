@@ -68,3 +68,6 @@
 [submodule "zsh/plugins/zsh-vi-mode"]
 	path = zsh/plugins/zsh-vi-mode
 	url = https://github.com/jeffreytse/zsh-vi-mode
+[submodule "tmux/plugins/extrakto"]
+	path = tmux/plugins/extrakto
+	url = https://github.com/laktak/extrakto

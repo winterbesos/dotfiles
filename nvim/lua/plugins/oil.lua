@@ -5,7 +5,9 @@ return {
   lazy = false,
   config = function()
     require("oil").setup({
-      default_file_explorer = true,
+      -- Keep netrw available for remote URLs such as scp://user@host//path.
+      -- Oil remains available through the `-` keymap below.
+      default_file_explorer = false,
       view_options = {
         show_hidden = true,
       },

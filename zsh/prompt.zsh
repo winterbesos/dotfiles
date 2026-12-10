@@ -229,9 +229,8 @@ function tog() {
 }
 
 function PR_EXTRA() {
-    # do nothing by default
-    # show time date
-    echo "%{$fg[yellow]%}[%*]"
+    # Show the current device name followed by the time.
+    echo "%{$fg[cyan]%}%B%m%b%{$reset_color%} %{$fg[yellow]%}[%*]"
 }
 
 # Show select exported environment variables
