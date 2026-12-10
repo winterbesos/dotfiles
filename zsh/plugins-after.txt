@@ -1,0 +1,4 @@
+zsh-users/zsh-autosuggestions
+jeffreytse/zsh-vi-mode
+Aloxaf/fzf-tab
+zsh-users/zsh-syntax-highlighting

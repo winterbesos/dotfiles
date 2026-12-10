@@ -23,3 +23,12 @@ elif [ ! -x "${TPM_DIR}/tpm" ]; then
     exit 1
 fi
 printf 'In tmux, press prefix + I to install plugins with TPM.\n'
+
+ANTIDOTE_DIR="${BASEDIR}/zsh/.antidote"
+if [ ! -e "${ANTIDOTE_DIR}" ]; then
+    git clone --depth=1 https://github.com/mattmc3/antidote.git "${ANTIDOTE_DIR}"
+elif [ ! -r "${ANTIDOTE_DIR}/antidote.zsh" ]; then
+    printf 'Antidote is incomplete at %s; repair or remove that directory.\n' "${ANTIDOTE_DIR}" >&2
+    exit 1
+fi
+printf 'Antidote will install zsh plugins when zsh starts.\n'

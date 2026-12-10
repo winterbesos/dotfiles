@@ -55,4 +55,3 @@
   - >
     git cleanall -f
     shell/plugins/
-    zsh/plugins/

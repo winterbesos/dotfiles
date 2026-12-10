@@ -5,24 +5,9 @@
 [submodule "zsh/plugins/dircolors-solarized"]
 	path = shell/plugins/dircolors-solarized
 	url = https://github.com/seebi/dircolors-solarized.git
-[submodule "zsh/plugins/zsh-syntax-highlighting"]
-	path = zsh/plugins/zsh-syntax-highlighting
-	url = https://github.com/zsh-users/zsh-syntax-highlighting.git
-[submodule "zsh/plugins/zsh-completions"]
-	path = zsh/plugins/zsh-completions
-	url = https://github.com/zsh-users/zsh-completions
-[submodule "zsh/plugins/zsh-autosuggestions"]
-	path = zsh/plugins/zsh-autosuggestions
-	url = https://github.com/zsh-users/zsh-autosuggestions
 [submodule "zsh/prompt/spaceship-prompt"]
 	path = zsh/prompt/spaceship-prompt
 	url = https://github.com/spaceship-prompt/spaceship-prompt.git
 [submodule "git-fuzzy"]
 	path = git-fuzzy
 	url = https://github.com/bigH/git-fuzzy.git
-[submodule "zsh/plugins/fzf-tab"]
-	path = zsh/plugins/fzf-tab
-	url = https://github.com/Aloxaf/fzf-tab
-[submodule "zsh/plugins/zsh-vi-mode"]
-	path = zsh/plugins/zsh-vi-mode
-	url = https://github.com/jeffreytse/zsh-vi-mode

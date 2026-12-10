@@ -3,20 +3,17 @@
 # Auto suggestion
 # Keep suggestions readable on dark backgrounds, but distinct from typed text.
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=245'
-source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 # z quick jump plugin
 source ~/.zsh/plugins/zsh-z.plugin.zsh
 
 zvm_after_init_commands+=('[ -f ~/.shell/fzf-key-bindings.zsh ] && source ~/.shell/fzf-key-bindings.zsh')
 zvm_after_init_commands+=('bindkey -M viins "^P" up-history; bindkey -M viins "^N" down-history')
-source ~/.zsh/plugins/zsh-vi-mode/zsh-vi-mode.plugin.zsh
-
-source ~/.zsh/plugins/fzf-tab/fzf-tab.plugin.zsh
-
 ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern)
 
 # Syntax highlighting should be loaded after other ZLE plugins.
-source ~/.zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+if (( $+functions[antidote] )); then
+    antidote load ~/.zsh/plugins-after.txt ~/.zsh/.antidote-cache/plugins-after.zsh
+fi
 
 if [[ "$(tput colors)" == "256" ]]; then
     ZSH_HIGHLIGHT_STYLES[default]=none

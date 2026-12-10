@@ -14,3 +14,12 @@ lazygit/state.yml
 # Installed and updated by TPM, not tracked by this repository.
 /tmux/plugins/
 /tmux/tpm/
+
+# Antidote and generated plugin loaders.
+/zsh/.antidote/
+/zsh/.antidote-cache/
+/zsh/plugins/fzf-tab/
+/zsh/plugins/zsh-autosuggestions/
+/zsh/plugins/zsh-completions/
+/zsh/plugins/zsh-syntax-highlighting/
+/zsh/plugins/zsh-vi-mode/
