@@ -8,6 +8,7 @@ source ~/.zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 source ~/.zsh/plugins/zsh-z.plugin.zsh
 
 zvm_after_init_commands+=('[ -f ~/.shell/fzf-key-bindings.zsh ] && source ~/.shell/fzf-key-bindings.zsh')
+zvm_after_init_commands+=('bindkey -M viins "^P" up-history; bindkey -M viins "^N" down-history')
 source ~/.zsh/plugins/zsh-vi-mode/zsh-vi-mode.plugin.zsh
 
 source ~/.zsh/plugins/fzf-tab/fzf-tab.plugin.zsh
