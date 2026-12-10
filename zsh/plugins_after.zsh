@@ -15,7 +15,7 @@ if (( $+functions[antidote] )); then
     antidote load ~/.zsh/plugins-after.txt ~/.zsh/.antidote-cache/plugins-after.zsh
 fi
 
-if [[ "$(tput colors)" == "256" ]]; then
+if [[ "${(t)ZSH_HIGHLIGHT_STYLES}" == *association* && "$(tput colors)" == "256" ]]; then
     ZSH_HIGHLIGHT_STYLES[default]=none
     ZSH_HIGHLIGHT_STYLES[unknown-token]=fg=160
     ZSH_HIGHLIGHT_STYLES[reserved-word]=fg=037,bold #,standout

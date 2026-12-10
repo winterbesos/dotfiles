@@ -10,8 +10,12 @@ Use `Ctrl-a` then `U` to update them. TPM manages their versions independently
 of this repository.
 
 Zsh plugins are managed by [antidote](https://github.com/mattmc3/antidote),
-which the installer bootstraps. The plugin lists are `zsh/plugins-before.txt`
+which the installer or the first zsh startup bootstraps. The plugin lists are `zsh/plugins-before.txt`
 and `zsh/plugins-after.txt`; run `antidote update` in zsh to update them.
+
+Run `task` to list dotfiles tasks and `task check` to check shell syntax and
+Git diff whitespace. In a project with a Taskfile, `tl` lists its tasks; `ld`
+opens lazydocker for the current Docker context.
 
 For the color scheme to look right, you will also need terminal-specific
 support. The configuration for that, along with a whole bunch of other

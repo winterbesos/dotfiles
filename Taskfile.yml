@@ -1,0 +1,17 @@
+version: '3'
+
+tasks:
+  default:
+    desc: List available dotfiles tasks
+    cmds:
+      - task --list
+
+  check:
+    desc: Check shell syntax and patch whitespace
+    cmds:
+      - bash -n install
+      - zsh -n zshrc
+      - zsh -n zsh/plugins_before.zsh
+      - zsh -n zsh/plugins_after.zsh
+      - git diff --check
+      - git diff --cached --check

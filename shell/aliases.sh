@@ -19,6 +19,10 @@ alias mv='mv -i'
 # git related aliases
 alias gag='git exec ag'
 
+# Project tasks and Docker dashboard.
+alias tl='task --list'
+alias ld='lazydocker'
+
 # g++ aliases
 alias g++='g++ -std=c++11'
 
