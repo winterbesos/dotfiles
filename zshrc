@@ -101,4 +101,4 @@ logcolor() {
 }
 
 export PATH=$PATH:$HOME/.maestro/bin
-. "/home/salo/.acme.sh/acme.sh.env"
+[[ -f "$HOME/.acme.sh/acme.sh.env" ]] && . "$HOME/.acme.sh/acme.sh.env"
