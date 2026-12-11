@@ -143,7 +143,7 @@ if [ -z "$TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS" ]; then
 	)
 fi
 
-# Mobile keeps the normal theme and removes only IP and date/time segments.
+# Mobile keeps the normal theme and removes IP, path, and date/time segments.
 if [ "${TMUX_POWERLINE_MOBILE:-0}" = "1" ]; then
 	_mobile_segments=()
 	for _mobile_segment in "${TMUX_POWERLINE_LEFT_STATUS_SEGMENTS[@]}"; do
@@ -157,7 +157,7 @@ if [ "${TMUX_POWERLINE_MOBILE:-0}" = "1" ]; then
 	_mobile_segments=()
 	for _mobile_segment in "${TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS[@]}"; do
 		case "${_mobile_segment%% *}" in
-			date|time|utc_time) continue ;;
+			pwd|date|time|utc_time) continue ;;
 		esac
 		_mobile_segments+=("$_mobile_segment")
 	done

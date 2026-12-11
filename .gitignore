@@ -1,5 +1,7 @@
 logs/*
 *.log
+myclirc.local
+.myclirc.local
 **/*_history.txt
 
 clash/Country.mmdb

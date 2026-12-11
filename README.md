@@ -16,14 +16,14 @@ tmux -L mobile -f ~/.config/tmux/mobile.conf new-session -A -s mobile
 ```
 
 This uses a separate tmux server with the regular powerline bar, omitting only
-IP addresses and date/time. Both `Ctrl-a` and `F1` work as the prefix;
-press `F1` twice to send a literal `F1`. Use prefix then `r` to reload the mobile
-configuration.
+IP addresses, the right-side path, and date/time. Both `Ctrl-a` and `F1` work as
+the prefix; press `F1` twice to send a literal `F1`. Use prefix then `r` to reload
+the mobile configuration.
 
 In either configuration, press prefix then `M` (Shift-m) to toggle the mobile
-status bar. CPU/memory and other segments remain visible; only IP addresses and
-date/time are hidden. The toggle applies to all sessions on the current tmux
-server and survives reloading the main configuration.
+status bar. CPU/memory and other segments remain visible; IP addresses, the
+right-side path, and date/time are hidden. The toggle applies to all sessions on
+the current tmux server and survives reloading the main configuration.
 
 Zsh plugins are managed by [antidote](https://github.com/mattmc3/antidote),
 which the installer or the first zsh startup bootstraps. The plugin lists are `zsh/plugins-before.txt`
@@ -53,6 +53,13 @@ You can make local customizations for some programs by editing these files:
 * `git` : `~/.gitconfig_local`
 * `hg` : `~/.hgrc_local`
 * `tmux` : `~/.tmux_local.conf`
+* `mycli` : `~/.myclirc.local` (private DSN aliases only)
+
+Mycli's shared settings and colors are managed in `myclirc`, linked to
+`~/.myclirc`. It loads private connections from `~/.myclirc.local` through
+`main.shared_dsns_file`. Keep that local file outside the repository, with
+permissions `600`, and put connection aliases in its `[alias_dsn]` section.
+Other settings in the local file are not loaded by this mechanism.
 
 Font
 Hack Nerd Font Mono
