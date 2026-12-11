@@ -9,6 +9,22 @@ press `Ctrl-a` then `I` to install the plugins listed in `tmux/plugins.conf`.
 Use `Ctrl-a` then `U` to update them. TPM manages their versions independently
 of this repository.
 
+For a compact tmux layout on a phone in portrait orientation, run:
+
+```sh
+tmux -L mobile -f ~/.config/tmux/mobile.conf new-session -A -s mobile
+```
+
+This uses a separate tmux server with the regular powerline bar, omitting only
+IP addresses and date/time. Both `Ctrl-a` and `F1` work as the prefix;
+press `F1` twice to send a literal `F1`. Use prefix then `r` to reload the mobile
+configuration.
+
+In either configuration, press prefix then `M` (Shift-m) to toggle the mobile
+status bar. CPU/memory and other segments remain visible; only IP addresses and
+date/time are hidden. The toggle applies to all sessions on the current tmux
+server and survives reloading the main configuration.
+
 Zsh plugins are managed by [antidote](https://github.com/mattmc3/antidote),
 which the installer or the first zsh startup bootstraps. The plugin lists are `zsh/plugins-before.txt`
 and `zsh/plugins-after.txt`; run `antidote update` in zsh to update them.

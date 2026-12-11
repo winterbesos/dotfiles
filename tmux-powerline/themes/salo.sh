@@ -142,3 +142,25 @@ if [ -z "$TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS" ]; then
 		#"utc_time 235 136 ${TMUX_POWERLINE_SEPARATOR_LEFT_THIN}"
 	)
 fi
+
+# Mobile keeps the normal theme and removes only IP and date/time segments.
+if [ "${TMUX_POWERLINE_MOBILE:-0}" = "1" ]; then
+	_mobile_segments=()
+	for _mobile_segment in "${TMUX_POWERLINE_LEFT_STATUS_SEGMENTS[@]}"; do
+		case "${_mobile_segment%% *}" in
+			lan_ip|wan_ip) continue ;;
+		esac
+		_mobile_segments+=("$_mobile_segment")
+	done
+	TMUX_POWERLINE_LEFT_STATUS_SEGMENTS=("${_mobile_segments[@]}")
+
+	_mobile_segments=()
+	for _mobile_segment in "${TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS[@]}"; do
+		case "${_mobile_segment%% *}" in
+			date|time|utc_time) continue ;;
+		esac
+		_mobile_segments+=("$_mobile_segment")
+	done
+	TMUX_POWERLINE_RIGHT_STATUS_SEGMENTS=("${_mobile_segments[@]}")
+	unset _mobile_segments _mobile_segment
+fi
