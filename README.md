@@ -25,6 +25,24 @@ status bar. CPU/memory and other segments remain visible; IP addresses, the
 right-side path, and date/time are hidden. The toggle applies to all sessions on
 the current tmux server and survives reloading the main configuration.
 
+Both layouts support these prefix shortcuts. The two pickers use Python 3
+and fzf. Press Enter to switch to a pane, Ctrl-P to toggle its live screen
+preview, or Esc to close the picker.
+
+* `/` searches the scrollback of every pane on this server. Selecting a
+  match opens its pane at the current screen.
+* `D` lists foreground Codex and Claude Code clients. Ctrl-R refreshes,
+  Ctrl-W searches for waiting tasks, and Ctrl-U clears the query.
+* `Z` hides the session status bar and zooms the current pane. Press it
+  again to restore the original window and session settings.
+
+The key inspector and client chooser moved to prefix then `Alt-/` and
+`Alt-Shift-d`. The AI picker reads pane options `@claude_state` and
+`@codex_state`. Without those, it labels screen estimates or shows unknown.
+For Codex, register `python3 ~/.config/tmux/codex-state.py` as a command
+hook for the events in the script's `STATES` map in `~/.codex/hooks.json`.
+Review the hooks in Codex with `/hooks`.
+
 Zsh plugins are managed by [antidote](https://github.com/mattmc3/antidote),
 which the installer or the first zsh startup bootstraps. The plugin lists are `zsh/plugins-before.txt`
 and `zsh/plugins-after.txt`; run `antidote update` in zsh to update them.
